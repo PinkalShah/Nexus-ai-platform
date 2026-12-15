@@ -1,7 +1,13 @@
+from pathlib import Path
+base_dir = Path(__file__).parent
+log_file = base_dir/"application.log"
+
+
 def stream_error_logs(filepath:str, keyword:str):
-    with open(filepath, "r") as file:
+    with open(filepath, "r", encoding="utf-8") as file:
         for line in file:
-            print(line)
+            if keyword in line:
+                print(line, end="")
 
 if __name__ == "__main__":
-    stream_error_logs("/home/pinkal-shah/Desktop/nexus-ai-platform/drills/application.log","ERROR")
+    stream_error_logs(log_file,"ERROR")
