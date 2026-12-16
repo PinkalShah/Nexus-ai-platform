@@ -1,0 +1,6 @@
+Application started
+INFO: User logged in
+ERROR: Database connection failed
+INFO: Request completed
+ERROR: Connection timeout
+Application stopped
